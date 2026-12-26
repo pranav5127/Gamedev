@@ -1,0 +1,9 @@
+[
+  {
+    "label": "Debug Current C++ File (GDB)",
+    "adapter": "GDB",
+    "request": "launch",
+    "program": "$ZED_DIRNAME/references",
+    "cwd": "$ZED_DIRNAME",
+  }
+]

@@ -1,0 +1,22 @@
+[
+  {
+    "label": "Build Current C++ File",
+    "command": "bash",
+    "args": [
+      "-c",
+      "FILE=\"${ZED_FILE:-main.cpp}\"; DIR=\"${ZED_DIRNAME:-.}\"; STEM=\"${ZED_STEM:-main}\"; g++ -std=c++23 -O0 -g -Wall -Wextra \"$FILE\" -o \"$DIR/$STEM\""
+    ],
+    "cwd": "$ZED_WORKTREE_ROOT",
+    "save": "current"
+  },
+  {
+    "label": "Run Current C++ File",
+    "command": "bash",
+    "args": [
+      "-c",
+      "FILE=\"${ZED_FILE:-main.cpp}\"; DIR=\"${ZED_DIRNAME:-.}\"; STEM=\"${ZED_STEM:-main}\"; g++ -std=c++23 -O0 -g -Wall -Wextra \"$FILE\" -o \"$DIR/$STEM\" && \"$DIR/$STEM\""
+    ],
+    "cwd": "$ZED_WORKTREE_ROOT",
+    "save": "current"
+  }
+]

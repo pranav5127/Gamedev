@@ -1,0 +1,30 @@
+# Compiled C/C++ binaries and object files
+*.o
+*.obj
+*.exe
+*.out
+*.gch
+*.pch
+
+# Specific executables in root and subdirectories
+/hello
+/references
+/basics/a.out
+/basics/references
+
+# CMake build directories and caches
+build/
+CMakeCache.txt
+CMakeFiles/
+CMakeScripts/
+CMakeInstall.cmake
+install_manifest.txt
+*.cmake
+.ninja_deps
+.ninja_log
+
+# IDE and Editor files
+.vscode/
+.idea/
+.cache/
+.DS_Store
