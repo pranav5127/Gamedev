@@ -12,18 +12,18 @@ void Logger::setLogLevel(Logger::LogLevel) { m_logLevel = Info; }
 
 void Logger::logInfo(const char *msg) {
   if (m_logLevel >= Info) {
-    std::cout << GREEN << "[INFO]:" << RESET << ' ' << msg << '\n';
+    std::cout << GREEN << "[INFO]:" << ' ' << msg << RESET<< '\n';
   }
 }
 
 void Logger::logWarning(const char *msg) {
   if (m_logLevel >= Warning) {
-    std::cout << YELLOW << "[WARNING]:" << RESET << ' ' << msg << '\n';
+    std::cout << YELLOW << "[WARNING]:" << ' ' << msg << RESET <<'\n';
   }
 }
 
 void Logger::logError(const char *msg) {
   if (m_logLevel >= Error) {
-    std::cerr << RED << "[ERROR]:" << RESET << ' ' << msg << '\n';
+    std::cerr << RED << "[ERROR]:" << ' ' << msg << RESET << '\n';
   }
 }

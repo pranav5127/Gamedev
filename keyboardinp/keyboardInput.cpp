@@ -21,11 +21,11 @@ int main(void) {
     }
     if (IsKeyDown(KEY_A)) {
       ballPosition.x -= 2.0f;
-      logger.logInfo("Ball moves left");
+      logger.logWarning("Ball moves left");
     }
     if (IsKeyDown(KEY_S)) {
       ballPosition.y += 2.0f;
-      logger.logInfo("Ball moves down");
+      logger.logError("Ball moves down");
     }
     if (IsKeyDown(KEY_W)) {
       ballPosition.y -= 2.0f;
